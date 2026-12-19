@@ -1,0 +1,6 @@
+.packages/
+*.snap
+*.snapshot
+*.envelope
+*.bin
+__pycache__/

@@ -1,0 +1,9 @@
+name: esp32-cam-cli-showcase
+description: Serial showcase for ESP32-CAM featuring live ASCII art, raw pixel inspection, ISP sweep, and multi-resolution JPEG benchmarking.
+license: 0BSD
+environment:
+  sdk: ^2.0.1-pre.80
+dependencies:
+  esp32-cam:
+    url: github.com/close2/toit-cam
+    version: ^0.1.0
